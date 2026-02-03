@@ -1,0 +1,111 @@
+.reservation-section{
+    padding-block: 6em;
+}
+
+.reservation-section__container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.title-form-block{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3em;
+}
+
+.block-title{
+    font-size: 4em;
+}
+
+.reservation-section__form{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.form__block{
+    display: flex;
+    flex-direction: column;
+}
+
+.reservation{
+    width: 100%;
+    background-color: rgb(237, 232, 232);
+    padding: 1em 0.625em;
+}
+
+.reservation-form__btn{
+    width: 150px;
+    margin-inline: auto;
+    font-size: 1.1em;
+}
+
+.reservation-form__btn:hover{
+    background-color: black;
+    color: white;
+}
+
+
+@media (width <= 1170px) {
+    .reservation-section__container{
+        padding-inline: 3em;
+    }
+
+    .reservation-section__image{
+        width: 500px;
+    }
+}
+
+@media (width <= 1100px) {
+
+    .title-form-block{
+        width: 400px;
+    }
+
+}
+
+@media (width <= 1010px) {
+    .reservation-section__container{
+        flex-direction: column;
+        gap: 3em;
+        align-items: center;
+    }
+
+    .title-form-block{
+        width: 100%;
+    }
+
+    .block-title{
+        text-align: center;
+    }
+
+    .reservation-section__image{
+        width: 700px;
+    }
+
+}
+
+@media (width <= 720px) {
+    .reservation-section__image{
+        width: 600px;
+    }
+}
+
+@media (width <= 610px) {
+    .reservation-section__image{
+        width: 100%;
+    }
+}
+
+@media (width <= 410px) {
+    .block-title{
+        font-size: 3em;
+    }
+
+    .reservation-form__btn{
+        font-size: 1em;
+        padding: none;
+    }
+}

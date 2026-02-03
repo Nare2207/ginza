@@ -1,0 +1,76 @@
+.notFound-header {
+    background-color: black;
+    padding-block: 5em;
+}
+
+.notFound-section {
+    padding-block: 4em;
+}
+
+.notFound-section__container {
+    display: flex;
+    justify-content: space-between;
+    gap: 2em;
+}
+
+.notFound-section__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    align-items: center;
+    justify-content: center;
+}
+
+.notFound-section__title {
+    font-size: 4em;
+}
+
+.notFound-section__text {
+    font-size: 2em;
+    text-align: center;
+    line-height: 2em;
+}
+
+.notFound-section__image {
+    width: 600px;
+}
+
+@media (width <=1130px) {
+    .notFound-section__container {
+        padding-inline: 2em;
+    }
+
+    .notFound-section__image {
+        width: 400px;
+    }
+}
+
+@media (width <=995px) {
+    .notFound-section__container {
+        flex-direction: column;
+    }
+
+    .notFound-section__image {
+        width: 100%;
+    }
+}
+
+@media (width <=570px) {
+    .notFound-section__title {
+        font-size: 3em;
+    }
+
+    .notFound-section__text {
+        font-size: 1.5em;
+    }
+}
+
+@media (width <= 440px) {
+    .notFound-section__title {
+        font-size: 2em;
+    }
+
+    .notFound-section__text {
+        font-size: 1.3em;
+    }
+}

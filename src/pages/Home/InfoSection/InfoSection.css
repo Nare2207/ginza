@@ -1,0 +1,95 @@
+.info-section {
+    padding-block: 7em;
+}
+
+.info-section__container {
+    display: flex;
+    flex-direction: column;
+    gap: 4em;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 6em;
+}
+
+.info:nth-child(2) {
+    flex-direction: row-reverse;
+}
+
+.info-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+/* .info-content__title {
+    font-size: 3.75em;
+    font-family: "Caudex-Italic";
+    font-weight: normal;
+} */
+
+.info-content__text {
+    line-height: 30px;
+    width: 386px;
+}
+
+
+
+@media (width <=1150px) {
+    .info-content__title {
+        font-size: 3em;
+    }
+
+    .info__image {
+        width: 500px;
+    }
+}
+
+@media (width <=980px) {
+    .info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .info:nth-child(2) {
+        flex-direction: column;
+    }
+
+    .info-content {
+        align-items: center;
+    }
+
+    .info-content__text {
+        width: 600px;
+    }
+}
+
+@media (width <=610px) {
+    .info-content__text {
+        width: 400px;
+    }
+
+    .info__image {
+        width: 400px;
+    }
+}
+
+@media (width <=400px) {
+    .info {
+        gap: 3em;
+    }
+
+    .info-content__title {
+        font-size: 2em;
+    }
+
+    .info-content__text {
+        width: 300px;
+    }
+
+    .info__image {
+        width: 300px;
+    }
+}

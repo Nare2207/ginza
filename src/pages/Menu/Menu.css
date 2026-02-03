@@ -1,0 +1,50 @@
+.section__card-block{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3em;
+    place-items: center;
+}
+
+.section__card{
+    transition: .2s linear;
+}
+
+.section__card:hover{
+    transform: scale(1.05);
+}
+
+.card__img{
+    margin-bottom: 1em;
+}
+
+@media (width <= 1060px) {
+    .section__card,
+    .card__img{
+        width: 400px;
+    }
+}
+
+@media (width <= 860px) {
+    .section__card-block{
+        grid-template-columns: 1fr;
+    }
+
+    .section__card,
+    .card__img{
+        width: 100%;
+    }
+
+    .section__card{
+        padding-inline: 1.5em;
+    }
+}
+
+@media (width <= 330px) {
+    .section__card{
+        padding-inline: 0;
+    }
+
+    .card__content{
+        padding-inline: 1em;
+    }
+}

@@ -1,0 +1,9 @@
+@font-face {
+    font-family: "Caudex-Regular";
+    src: url(/public/font/Caudex/Caudex-Regular.ttf);
+}
+
+@font-face {
+    font-family: "Caudex-Italic";
+    src: url(/public/font/Caudex/Caudex-Italic.ttf);
+}

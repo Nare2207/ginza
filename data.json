@@ -1,0 +1,284 @@
+{
+    "navList": [
+        {
+            "path": "/",
+            "page": "Home"
+        },
+        {
+            "path": "/menu",
+            "page": "Menu"
+        },
+        {
+            "path": "/about",
+            "page": "Our story"
+        },
+        {
+            "path": "/review",
+            "page": "Reviews"
+        },
+        {
+            "path": "/contact",
+            "page": "Contact"
+        }
+    ],
+    "dishesBlock": [
+        {
+            "image": "vegetable-pho.avif",
+            "title": "Vegetable Pho",
+            "price": "$8",
+            "text": "Ginza Pho is based on a family recipe that's been handed down for generations. It's a spicy, light and aromatic noodle soup."
+        },
+        {
+            "image": "tonkatsu-ramen.avif",
+            "title": "Tonkatsu Ramen",
+            "price": "$7",
+            "text": "Our bespoke ramen comes with handmade noodles, a wide array of toppings to choose from and homemade broth."
+        }
+    ],
+    "infoBlock": [
+        {
+            "title": "Great food for the whole family",
+            "text": "Some of the best memories revolve around good food and family – that's why we welcome all of your loved ones, including children. We have dedicated family seating section towards the back of the restaurant. ",
+            "image": "family-food.avif"
+        },
+        {
+            "title": "We are here to lighten up your evening",
+            "text": "All of our waiters have worked in our kitchen, meaning that they know the menu inside out and can help you, whether you need to check for allergens or need a hand for picking the right kind of wine.",
+            "image": "lightenup-evening.avif"
+        },
+        {
+            "title": "We welcome your animal friends",
+            "text": "Our restaurant is pet-friendly, meaning that you can bring your furry friends with you. We ask for calm and collected behavior from all of our animal customers. ",
+            "image": "animal.avif"
+        }
+    ],
+
+    "starterBlock": [
+        {
+            "food": "dumplings.avif",
+            "price": "$8",
+            "title": "Dumplings",
+            "text": "Choose from vegetable, chicken or pork filling. Served with dipping sauce and garnish."
+        },
+        {
+            "food": "chefs-special.avif",
+            "price": "$11",
+            "title": "Chef's Special",
+            "text": "Avocado, lime, salmon, mushrooms and garnish served with pickled ginger and spring onions."
+        }
+    ],
+
+    "bowlsBlock": [
+        {
+            "image": "vegetable-pho.avif",
+            "title":"Vegetable Pho",
+            "price": "$7",
+            "text": "Ginza Pho is a spicy, light and aromatic noodle soup served piping hot."
+        },
+        {
+            "image": "tonkatsu-ramen.avif",
+            "title":"Tonkatsu Ramen",
+            "price": "$8",
+            "text": "Our bespoke ramen comes with handmade noodles, a wide array of toppings and homemade broth."
+        },
+        {
+            "image": "vermicelli-donburi.avif",
+            "title":"Vermicelli Donburi",
+            "price": "$9",
+            "text": "Modern fusion dish combining rice noodles with a classic rice bowl. Vegetarian option available."
+        },
+        {
+            "image": "teriyaki-donburi.avif",
+            "title":"Teriyaki Donburi",
+            "price": "$10",
+            "text": "A crown pleaser, our homemade teriyaki sauce served with chicken or tofu and greens."
+        }
+    ],
+    "bowlsBlock": [
+        {
+            "image": "vegetable-pho.avif",
+            "title":"Vegetable Pho",
+            "price": "$7",
+            "text": "Ginza Pho is a spicy, light and aromatic noodle soup served piping hot."
+        },
+        {
+            "image": "tonkatsu-ramen.avif",
+            "title":"Tonkatsu Ramen",
+            "price": "$8",
+            "text": "Our bespoke ramen comes with handmade noodles, a wide array of toppings and homemade broth."
+        },
+        {
+            "image": "vermicelli-donburi.avif",
+            "title":"Vermicelli Donburi",
+            "price": "$9",
+            "text": "Modern fusion dish combining rice noodles with a classic rice bowl. Vegetarian option available."
+        },
+        {
+            "image": "teriyaki-donburi.avif",
+            "title":"Teriyaki Donburi",
+            "price": "$10",
+            "text": "A crown pleaser, our homemade teriyaki sauce served with chicken or tofu and greens."
+        }
+    ],
+
+    "sushiBlock": [
+        {
+            "image": "philadelfia-roll.avif",
+            "title":"Philadelphia Roll",
+            "price": "$8",
+            "text": "A modern classic. Sushi roll with salmon, avocado, cream cheese, and surimi sticks."
+        },
+        {
+            "image": "sanfrancisco-roll.avif",
+            "title":"San Francisco Roll ",
+            "price": "$7",
+            "text": "Inside out roll with surimi, tuna, cream cheese, sesame seeds and fried onions."
+        },
+        {
+            "image": "dragon-roll.avif",
+            "title":"Dragon Roll",
+            "price": "$9",
+            "text": "Inside out roll with fried king prawns, avocado, Japanese omelet and cream cheese."
+        },
+        {
+            "image": "nigiri-plate.avif",
+            "title":"Nigiri Plate",
+            "price": "$15",
+            "text": "A selection of our finest nigiri: choose from salmon, tuna, tilapia, surimi, prawns and vegetarian options."
+        }
+    ],
+
+    "drinksBlock": [
+        {
+            "image": "sapporo-beer.webp",
+            "title":"Sapporo Beer ",
+            "price": "$8",
+            "text": "Premium Japanese beer."
+        },
+        {
+            "image": "kokuryu.jpg",
+            "title":"Kokuryu Sake ",
+            "price": "$8",
+            "text": "Daidinjo sake with a mild aroma and subtle floral notes."
+        },
+        {
+            "image": "tozai.webp",
+            "title":"Tozai Sake",
+            "price": "$31",
+            "text": "Smooth, fruity, and cloudy sake, perfect for pairing."
+        },
+        {
+            "image": "juyodai.webp",
+            "title":"Juyodai Sake",
+            "price": "$35",
+            "text": "An easy-drinking premium sake with a rich flavor."
+        }
+    ],
+
+    "aboutSection": [
+        {
+            "image": "aboutimg1.avif",
+            "title": "How Ginza came to be",
+            "text": "Ginza had an unconventional start as a restaurant. Originally opening as a pop-up event, our original aim was to showcase the unique culinary stylings of our head chef, Kabu Natsu. "
+        },
+        {
+            "image": "restorant.avif",
+            "text": "When it became clear that there was going to be continued interest in the eating experience we’d curated, we found a permanent location, expanded our menu, and began regular service. That was 5 years ago, and we’re still going strong today.",
+            "text1": "Though we’ve come a long way from where we started (we’re up to 12 chefs and 10 servers on a normal evening), our focus has ever shifted. When you eat with us, you can expect to find new flavors, existing foods, and a sparkling evening."
+        }
+    ],
+
+    "experienceBlock": [
+        {
+            "author": "Jennifer Fayer",
+            "text": "We come to Ginza a lot for lunch during the work week, but have started meeting up here for sushi and drinks during the weekends, too. The service is great, the food is tasty and the atmosphere pleasant"
+        },
+        {
+            "author": "Henry Shipman",
+            "text": "I first heard about Ginza on Uber Eats, and after ordering takeout a few times, we decided to try the dining in experience. Ginza lived up to its reputation and we thoroughly enjoyed our night."
+        },
+        {
+            "author": "Samantha Leslie",
+            "text": "I've been going to Ginza for years now. I love the fresh and well-prepared food, the knowledgeable staff and reasonable prices. It's an all-around wonderful Asian fusion restaurant."
+        }
+    ],
+
+    "formBlock": [
+        {
+            "id": "name",
+            "for": "name",
+            "label": "Name",
+            "input": "text",
+            "placeholder": "Your name"
+        },
+        {
+            "id": "lastName",
+            "for": "lastName",
+            "label": "Last name",
+            "input": "text",
+            "placeholder": "Your last name"
+        },
+        {
+            "id": "email",
+            "for": "email",
+            "label": "Your email*",
+            "input": "mail",
+            "placeholder": "Your email address"
+        }
+    ],
+
+    "footerBlock": [
+        {
+            "title": "Links",
+            "nested": [
+                {
+                    "path": "/menu",
+                    "text": "Menu"
+                },
+                {
+                    "path": "/",
+                    "text": "Allergens"
+                }
+            ]
+        },
+        {
+            "title": "Contact",
+            "nested": [
+                {
+                    "path": "/",
+                    "text": "701-931-6988"
+                },
+                {
+                    "path": "/",
+                    "text": "info@ginza.com"
+                }
+            ]
+        },
+        {
+            "title": "Hours",
+            "nested": [
+                {
+                    "path": "/",
+                    "text": "Monday - Sunday"
+                },
+                {
+                    "path": "/",
+                    "text": "10 am - 10 pm"
+                }
+            ]
+        },
+        {
+            "title": "Location",
+            "nested": [
+                {
+                    "path": "/",
+                    "text": "1420 Willis Avenue"
+                },
+                {
+                    "path": "/",
+                    "text": "Jacksonville, FL 32216"
+                }
+            ]
+        }
+    ]
+}

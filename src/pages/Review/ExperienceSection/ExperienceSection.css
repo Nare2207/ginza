@@ -1,0 +1,70 @@
+.experience-section {
+    padding-block: 6em;
+}
+
+.experience-section__container {
+    display: flex;
+    gap: 3em;
+}
+
+.experience-section__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.experience-section__title {
+    font-size: 4em;
+}
+
+.experience-block {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.content__text {
+    width: 100%;
+}
+
+.content__author {
+    font-style: italic;
+    color: rgb(88, 87, 87);
+}
+
+
+@media (width <=1165px) {
+    .experience-section {
+        padding-inline: 2em;
+    }
+
+    .experience-section__title {
+        font-size: 3em;
+    }
+
+    .experience-section__image {
+        width: 500px;
+    }
+}
+
+@media (width <=1010px) {
+    .experience-section__container{
+        flex-direction: column;
+    }
+
+    .experience-section__image {
+        width: 100%;
+    }
+
+    .experience-section__content{
+        gap: 2em;
+    }
+
+   
+}
+
+@media (width <= 460px) {
+    .experience-section__title {
+        font-size: 1.5em;
+    }
+}

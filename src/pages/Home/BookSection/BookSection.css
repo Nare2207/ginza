@@ -1,0 +1,35 @@
+.book-section {
+    background-color: rgb(246, 245, 245);
+    padding-block: 7em;
+}
+
+.book-section__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 2em;
+
+}
+
+.book-section__btn {
+    font-size: 1.06em;
+    border-radius: 10px;
+}
+
+.book-section__btn:hover {
+    background-color: black;
+    color: white;
+}
+
+
+@media (width <=340px) {
+    .book-section {
+        padding-block: 3em;
+    }
+
+    .book-section__title {
+        font-size: 2.5em;
+    }
+}

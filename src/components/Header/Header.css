@@ -1,0 +1,145 @@
+.header {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 20px;
+}
+
+.header-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    gap: 2.25em;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 1.5em;
+}
+
+.nav-menu__item {
+    font-size: 1.25em;
+}
+
+.nav-menu__item:hover,
+.nav-menu__item .active {
+    font-family: "Caudex-Italic";
+}
+
+.burger-menu {
+    display: none;
+}
+
+
+@media (width <=910px) {
+    .header-container {
+        flex-direction: row;
+        align-items: center;
+    }
+
+
+    .burger-menu {
+        display: block;
+        font-size: 1.5em;
+        color: #fff;
+        position: absolute;
+        z-index: 1;
+    }
+
+    .nav-menu {
+        display: none;
+    }
+
+    .menu--opened {
+        display: flex;
+        flex-direction: column;
+        gap: 2.5em;
+        width: 370px;
+        height: 100vh;
+        background-color: rgba(22, 21, 21, 0.778);
+        padding: 4em;
+        text-align: center;
+        position: absolute;
+        top: 0;
+        left: 87%;
+
+    }
+
+    .nav-menu__item {
+        border-bottom: 2px solid white;
+        padding-bottom: 10px;
+    }
+
+}
+
+@media (width <=865px) {
+    .menu--opened {
+        left: 77%;
+    }
+}
+
+@media (width <=745px) {
+    .menu--opened {
+        left: 81%;
+        width: 300px;
+    }
+}
+
+@media (width <=640px) {
+    .menu--opened {
+        left: 60%;
+    }
+
+    .x-mark{
+        position: absolute;
+        right: 30px;
+    }
+}
+
+@media (width <= 530px) {
+    .menu--opened {
+        left: -66%;
+        width: 530px;
+    }
+
+    .x-mark{
+        position: absolute;
+        right: 290px;
+    }
+}
+
+@media (width <=460px) {
+    .menu--opened {
+        left: -50%;
+        width: 460px;
+    }
+
+    .x-mark{
+        right: 270px;
+    }
+}
+
+@media (width <= 400px) {
+    .menu--opened {
+        left: -38%;
+        width: 400px;
+    }
+
+    .x-mark{
+        right: 230px;
+    }
+}
+
+@media (width <=320px) {
+    .menu--opened {
+        left: -20%;
+        width: 320px;
+    }
+
+    .x-mark{
+        right: -45px;
+    }
+}

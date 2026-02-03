@@ -1,0 +1,8 @@
+.contact-header{
+    background: url(/public/images/contacts-bg.avif) no-repeat center / cover;
+    color: white;
+}
+
+.contact-header__container{
+    padding-block: 14em;
+}

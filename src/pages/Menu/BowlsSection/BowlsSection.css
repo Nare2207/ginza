@@ -1,0 +1,10 @@
+.bowls-section{
+     background-color: rgb(246, 245, 245);
+     padding-block: 3.125em;
+}
+
+.bowl-section__title{
+    text-align: center;
+    margin-bottom: 1em;
+}
+

@@ -1,0 +1,9 @@
+.map-section{
+    background-color: rgb(246, 245, 245);
+}
+
+iframe{
+    width: 100%;
+    height: 600px;
+    border: 0;
+}

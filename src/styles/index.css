@@ -1,0 +1,120 @@
+body {
+  font-family: sans-serif;
+  position: relative;
+}
+
+.container {
+  max-width: 1240px;
+  margin-inline: auto;
+}
+
+.page__header {
+  color: #fff;
+}
+
+.page-title {
+  font-size: clamp(32px, 4.167vw, 80px);
+  font-family: "Caudex-Italic";
+  font-weight: normal;
+  text-align: center;
+}
+
+.page__btn {
+  padding: 1.25em 1.56em;
+  border: 1px solid black;
+}
+
+.section-title {
+  font-family: "Caudex-Italic";
+  font-size: 3.75em;
+  font-weight: normal;
+  /* text-align: center; */
+}
+
+.card-block {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-block__item,
+.card-block__item-img {
+  width: 498px;
+
+}
+
+.card-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-title {
+  font-size: 2em;
+  font-family: "Caudex-Italic";
+  font-weight: lighter;
+}
+
+.card-text {
+  width: 360px;
+  line-height: 30px;
+}
+
+.card-price {
+  font-size: 1.875em;
+  font-family: "Caudex-Italic";
+}
+
+
+@media (width <=1010px) {
+  .card-block {
+    flex-direction: column;
+    align-items: center;
+    gap: 3em;
+  }
+}
+
+@media (width <=520px) {
+
+  .card-block__item,
+  .card-block__item-img {
+    width: 350px;
+  }
+
+  .card-title {
+    font-size: 1.5em;
+  }
+
+  .card-text {
+    width: 300px;
+    line-height: 20px;
+  }
+
+  .card-price{
+    font-size: 1.5em;
+  }
+}
+
+@media (width <=360px) {
+
+  .popular-section__title {
+    font-size: 3em;
+  }
+
+  .card-block__item,
+  .card-block__item-img {
+    width: 300px;
+  }
+
+  .card-title {
+    font-size: 1.2em;
+  }
+
+  .card-text {
+    width: 250px;
+    line-height: 20px;
+    font-size: 0.9em;
+  }
+
+  .card-price {
+    font-size: 1.2em;
+  }
+}

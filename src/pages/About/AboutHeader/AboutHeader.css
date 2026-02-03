@@ -1,0 +1,9 @@
+.about-header{
+    background: url(/public/images/about-bg.avif) no-repeat center / cover;
+    color: white;
+
+}
+
+.about-header__container{
+    padding-block: 14em;
+}

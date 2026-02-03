@@ -1,0 +1,96 @@
+.footer {
+    background-color: black;
+    color: white;
+    padding-block: 6em;
+}
+
+.footer__container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo-media-block {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 2em;
+}
+
+.media-block {
+    display: flex;
+    gap: 1.5em;
+
+}
+
+.icon {
+    font-size: 1.5em;
+    transition: 0.2s linear;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+}
+
+.footer__info-block {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.info-block__item {
+    display: flex;
+    flex-direction: column;
+    gap: 3em;
+}
+
+.info-block__item-title {
+    font-family: "Caudex-Italic";
+    font-weight: normal;
+    font-size: 2em;
+}
+
+.nested-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+.nested-list__item:hover {
+    opacity: 0.8;
+}
+
+
+@media (width <=830px) {
+    .footer__container {
+        flex-direction: column;
+        padding-inline: 1.5em;
+        gap: 2em;
+    }
+
+    .logo-media-block {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+
+@media (width <=700px) {
+    .footer__info-block {
+        grid-template-columns: repeat(2, 1fr);
+        place-items: center;
+        row-gap: 2em;
+    }
+
+    .info-block__item {
+        gap: 1.5em;
+    }
+}
+
+@media (width <=340px) {
+    .media-block {
+        gap: 0.5em;
+    }
+
+    .footer__info-block {
+        gap: 2em;
+    }
+}

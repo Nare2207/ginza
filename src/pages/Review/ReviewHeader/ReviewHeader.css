@@ -1,0 +1,8 @@
+.review-header{
+    background: url(/public/images/customer-bg.avif) no-repeat center / cover;
+    color: white;
+}
+
+.review-header__container{
+    padding-block: 14em;
+}

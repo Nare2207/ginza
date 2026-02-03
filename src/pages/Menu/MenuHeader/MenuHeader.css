@@ -1,0 +1,45 @@
+.menu-header{
+    background: url(/public/images/menu-bg.avif) no-repeat center / cover;
+}
+
+.menu-header__container{
+    padding-block: 14em;
+
+}
+
+.menu-header__title{
+    margin-bottom: 10px;
+}
+
+.green-advertisment{
+    background-color: rgb(80, 118, 37);
+    padding: 3.125em 8em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Caudex-Italic";
+    text-align: center;
+}
+
+.green-advertisment__btn{
+    border-color: white;
+    color: white;
+}
+
+.green-advertisment__btn:hover{
+    background-color: white;
+    color: rgb(80, 118, 37);
+}
+
+@media (width <= 940px) {
+    .green-advertisment{
+        flex-direction: column;
+        gap: 2em;
+    }
+}
+
+@media (width <= 460px) {
+    .green-advertisment{
+        padding: 2em;
+    }
+}

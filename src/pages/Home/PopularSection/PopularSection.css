@@ -1,0 +1,119 @@
+.popular-section {
+    background-color: rgb(246, 245, 245);
+}
+
+.popular-section__container {
+    padding-block: 4em;
+    display: flex;
+    flex-direction: column;
+    gap: 4em;
+}
+
+.title-text-block {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+.popular-section__title {
+    text-align: center;
+}
+
+/* .dishes-block__item-price {
+    font-size: 1.875em;
+    font-family: "Caudex-Italic";
+} */
+
+/* .dishes-block {
+    display: flex;
+    justify-content: space-between;
+} */
+
+/* .dishes-block__item,
+.dishes-block__item-img {
+    width: 498px;
+} */
+
+/* .dishes-block__item-content {
+    display: flex;
+    justify-content: space-between;
+} */
+
+/* .dishes-block__item-title {
+    font-size: 2em;
+    font-family: "Caudex-Italic";
+    font-weight: lighter;
+} */
+
+/* .dishes-block__item-text {
+    width: 360px;
+    line-height: 30px;
+} */
+
+.popular-section__btn {
+    width: 140px;
+    margin-inline: auto;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+.popular-section__btn:hover {
+    background-color: black;
+    color: white;
+}
+
+
+/* @media (width <=1010px) {
+    .dishes-block {
+        flex-direction: column;
+        align-items: center;
+        gap: 3em;
+    }
+}
+
+@media (width <=520px) {
+
+    .dishes-block__item,
+    .dishes-block__item-img {
+        width: 350px;
+    }
+
+    .dishes-block__item-title {
+        font-size: 1.5em;
+    }
+
+    .dishes-block__item-text {
+        width: 300px;
+        line-height: 20px;
+    }
+
+    .dishes-block__item-price {
+        font-size: 1.5em;
+    }
+}
+
+@media (width <=360px) {
+
+    .popular-section__title {
+        font-size: 3em;
+    }
+
+    .dishes-block__item,
+    .dishes-block__item-img {
+        width: 300px;
+    }
+
+    .dishes-block__item-title {
+        font-size: 1.2em;
+    }
+
+    .dishes-block__item-text {
+        width: 250px;
+        line-height: 20px;
+        font-size: 0.9em;
+    }
+
+    .dishes-block__item-price {
+        font-size: 1.2em;
+    }
+} */
